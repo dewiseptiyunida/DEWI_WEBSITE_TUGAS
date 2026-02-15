@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="stylesheet" type="text/css" href="../css/kalkulatr.css">
+        <title>Tugas JavaScript</title>
+    </head>
+    <body>
+        <header>
+            <h2 class="slideIn">KALKULATOR DEWI</h2>
+            <img src="../img/kalkulator.png" style="width: 120px; height: auto;">
+        </header>
+        <div class="wrap">
+        <div class="kalkinput">
+        <table border="10">
+        <tr>
+            <td><label style="color: white;">ANGKA 1</label></td>
+            <td><input type="number" id="angka1" placeholder=" Input angka pertama" style="height: 10px;"></td>
+        </tr>
+        <tr>
+            <td><label style="color: white;">ANGKA 2</label></td>
+            <td><input type="number" id="angka2" placeholder=" Input angka kedua" style="height: 10px;"></td>
+        </tr>
+        <tr>
+            <td><label style="color: white;"><b>HASIL &nbsp :</b></label></td>
+            <td><span id="hasil" style="color: white;"></span></td>
+        </tr>
+        <tr>
+            <td colspan="2" class="opsi">
+            <button onclick="hitung('+')">+</button>
+            <button onclick="hitung('-')">-</button>
+            <button onclick="hitung('/')">&div;</button>
+            <button onclick="hitung('*')">x</button>
+            </td>
+        </tr>
+        </table>
+        </div>
+        <div class="container">
+            <div class="calculatorbesar" id="kalkulatorbesar">
+                <h1>KALKULATOR</h1>
+                <input type="text" id="inputBox" placeholder="0">
+                <div>
+                    <button class="operator">AC</button>
+                    <button class="operator">DEL</button>
+                    <button class="operator">%</button>
+                    <button class="operator">&div;</button>
+                </div>
+            <div>
+                <button class="button">7</button>
+                <button class="button">8</button>
+                <button class="button">9</button>
+                <button class="operator">x</button>
+            </div>
+            <div>
+                <button class="button">4</button>
+                <button class="button">5</button>
+                <button class="button">6</button>
+                <button class="operator">-</button>
+            </div>
+            <div>
+                <button class="button">1</button>
+                <button class="button">2</button>
+                <button class="button">3</button>
+                <button class="operator">+</button>
+            </div>
+            <div>
+                <button class="button">00</button>
+                <button class="button">0</button>
+                <button class="button">.</button>
+                <button class="samadengan">=</button>
+            </div>
+        </div>
+        </div>
+    </div>
+        <footer>
+            <div class="footerBottom">
+                <p>Copyright &copy;2025; Designed by <span class="designer">Nida istri jaemin</span></p>
+            </div>
+        </footer>
+        <script src="../js/script.js"></script>
+    </body>
+</html>
